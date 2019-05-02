@@ -1,6 +1,6 @@
 # Index
 - [1. Getting Started](https://github.com/ChaehyeonLee/Recommender_Systems/wiki/1.-Getting-Started)
-- [2. Introduction to Python]
+- [2. Introduction to Python](https://github.com/ChaehyeonLee/Recommender_Systems/wiki/2.-Introduction-to-Python)
 - [3. Evaluating Recommender Systems]
 - [4. A Recommender Engine Framework]
 - [5. Content-Based Filtering]
